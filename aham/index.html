@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Amigos dos Pets 🐾</title>
+
+<style>
+:root {
+    --caramelo: #FFB703;
+    --marrom: #8D6E63;
+    --verde: #A5D6A7;
+    --fundo: #FFFDF9;
+    --texto: #3E2723;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: var(--fundo);
+    color: var(--texto);
+    line-height: 1.6;
+}
+
+/* ===== HEADER ===== */
+header {
+    background: linear-gradient(135deg, var(--caramelo), #F4A261);
+    color: #4E342E;
+    padding: 28px 15px;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+
+nav a {
+    color: #4E342E;
+    text-decoration: none;
+    margin: 0 14px;
+    font-weight: 600;
+    transition: opacity 0.3s;
+}
+
+nav a:hover {
+    opacity: 0.7;
+}
+
+/* ===== SEÇÃO ===== */
+section {
+    max-width: 1100px;
+    margin: auto;
+    padding: 45px 20px;
+    text-align: center;
+}
+
+section h2 {
+    font-size: 1.8rem;
+    margin-bottom: 12px;
+}
+
+section p {
+    max-width: 720px;
+    margin: 0 auto 35px;
+    font-size: 1.1rem;
+}
+
+/* ===== IMAGENS ===== */
+.images {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+    margin-bottom: 40px;
+}
+
+.images img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+    border-radius: 18px;
+    box-shadow: 0 10px 22px rgba(0,0,0,0.15);
+    transition: transform 0.3s ease;
+}
+
+.images img:hover {
+    transform: scale(1.04);
+}
+
+/* Terceira maior */
+.images img:nth-child(3) {
+    grid-column: span 2;
+    height: 270px;
+}
+
+/* ===== BOTÃO ===== */
+button {
+    padding: 15px 36px;
+    background: var(--verde);
+    color: #2E7D32;
+    border: none;
+    border-radius: 30px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 8px 18px rgba(0,0,0,0.2);
+    transition: transform 0.2s, background 0.3s;
+}
+
+button:hover {
+    background: #81C784;
+    transform: translateY(-2px);
+}
+
+/* ===== FOOTER ===== */
+footer {
+    background: #F5EFEA;
+    color: #5D4037;
+    text-align: center;
+    padding: 16px;
+    font-size: 0.9rem;
+}
+
+/* ===== MOBILE ===== */
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 1.6rem;
+    }
+
+    section h2 {
+        font-size: 1.4rem;
+    }
+
+    .images {
+        grid-template-columns: 1fr;
+    }
+
+    .images img,
+    .images img:nth-child(3) {
+        grid-column: span 1;
+        height: 200px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Amigos dos Pets 🐶🐱</h1>
+    <nav>
+        <a href="index.html">Início</a>
+        <a href="sobre.html">Quem Somos</a>
+        <a href="divulgue.html">Ajude 🐾</a>
+    </nav>
+</header>
+
+<section>
+    <h2>Um grupo de amigos, um mesmo propósito 🐾</h2>
+    <p>
+        Somos um grupo de amigos que decidiu se unir para ajudar pets em situação de
+        abandono. Fazemos isso com carinho, união e vontade de fazer a diferença.
+    </p>
+
+    <div class="images">
+        <img src="images_15.jpg" alt="Pet acolhido">
+        <img src="images_16.jpg" alt="Cuidado diário">
+        <img src="images_17.jpg" alt="Amizade e adoção">
+    </div>
+
+    <a href="divulgue.html">
+        <button>Quero ajudar 🐶</button>
+    </a>
+</section>
+
+<footer>
+    Feito com ❤️ por amigos que amam pets • 2026
+</footer>
+
+</body>
+</html>

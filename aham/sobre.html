@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sobre Nós 🐾</title>
+
+<style>
+:root {
+    --caramelo: #FFB703;
+    --marrom: #8D6E63;
+    --verde: #A5D6A7;
+    --fundo: #FFFDF9;
+    --texto: #3E2723;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: var(--fundo);
+    color: var(--texto);
+    line-height: 1.6;
+}
+
+/* ===== HEADER ===== */
+header {
+    background: linear-gradient(135deg, var(--caramelo), #F4A261);
+    color: #4E342E;
+    padding: 26px 15px;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+
+nav a {
+    color: #4E342E;
+    text-decoration: none;
+    margin: 0 14px;
+    font-weight: 600;
+}
+
+nav a:hover {
+    opacity: 0.7;
+}
+
+/* ===== CONTEÚDO ===== */
+.container {
+    max-width: 900px;
+    margin: 40px auto;
+    background: white;
+    padding: 40px 30px;
+    border-radius: 18px;
+    box-shadow: 0 12px 30px rgba(0,0,0,0.12);
+}
+
+.container h2 {
+    font-size: 1.8rem;
+    margin-bottom: 20px;
+}
+
+.container p {
+    font-size: 1.05rem;
+    margin-bottom: 18px;
+}
+
+/* ===== DESTAQUE ===== */
+.highlight {
+    background: #FFF3E0;
+    border-left: 6px solid var(--caramelo);
+    padding: 16px 18px;
+    border-radius: 10px;
+    margin: 25px 0;
+    font-style: italic;
+}
+
+/* ===== BOTÃO ===== */
+.back {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 12px 30px;
+    background: var(--verde);
+    color: #2E7D32;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background 0.3s, transform 0.2s;
+}
+
+.back:hover {
+    background: #81C784;
+    transform: translateY(-2px);
+}
+
+/* ===== FOOTER ===== */
+footer {
+    text-align: center;
+    color: #6D4C41;
+    font-size: 0.9rem;
+    margin: 30px 0;
+}
+
+/* ===== MOBILE ===== */
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 1.6rem;
+    }
+
+    .container {
+        margin: 20px;
+        padding: 30px 20px;
+    }
+
+    .container h2 {
+        font-size: 1.4rem;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Quem Somos 🐶🐱</h1>
+    <nav>
+        <a href="index.html">Início</a>
+        <a href="sobre.html">Quem Somos</a>
+        <a href="divulgue.html">Ajude 🐾</a>
+    </nav>
+</header>
+
+<div class="container">
+    <h2>Sobre nós 🐾</h2>
+
+    <p>
+        Somos um grupo de amigos unidos pelo amor aos animais e pela vontade de ajudar
+        pets em situação de vulnerabilidade. Nosso projeto nasceu de forma simples,
+        com pequenas atitudes e muita empatia.
+    </p>
+
+    <p>
+        Não somos uma grande ONG — somos pessoas comuns que acreditam que cuidar,
+        proteger e conscientizar pode mudar vidas, tanto de animais quanto de humanos.
+    </p>
+
+    <div class="highlight">
+        Nossa iniciativa não possui fins lucrativos e tem como base a união,
+        o respeito e o amor pelos pets.
+    </div>
+
+    <p>
+        O projeto está previsto para iniciar oficialmente suas atividades em
+        <strong>2026</strong>, com ações voltadas à divulgação, apoio à adoção
+        responsável e conscientização da comunidade.
+    </p>
+
+    <p>
+        Acreditamos que pequenas atitudes, quando feitas em grupo, geram grandes mudanças 🐾
+    </p>
+
+    <a href="index.html" class="back">← Voltar ao início</a>
+</div>
+
+<footer>
+    Feito com ❤️ por amigos que amam pets • 2026
+</footer>
+
+</body>
+</html>
